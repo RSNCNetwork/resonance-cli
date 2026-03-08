@@ -19,6 +19,7 @@ export interface CLIConfig {
   keyId?: string;
   secret?: string;
   endpoint?: string;
+  activeBrandId?: string;
 }
 
 /** Default API endpoint */
