@@ -22,6 +22,7 @@ import { registerAgentCommand } from './commands/agent.js';
 import { registerNetworkIntelCommand } from './commands/network-intel.js';
 import { registerGrowthCommand } from './commands/growth.js';
 import { registerConverseCommand } from './commands/converse.js';
+import { registerWalletCommand } from './commands/wallet.js';
 
 export function createProgram(): Command {
   const program = new Command();
@@ -47,6 +48,7 @@ export function createProgram(): Command {
   registerNetworkIntelCommand(program);
   registerGrowthCommand(program);
   registerConverseCommand(program);
+  registerWalletCommand(program);
 
   return program;
 }
